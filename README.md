@@ -1,80 +1,80 @@
-0. 本プロジェクトの目的
-本プロジェクトの目的は、古典ギリシア語の辞書に誰でもアクセスし、内容について議論できる場を提供することである。
-そのために、PERSEUSが公開しているLSJ (A Greek-English Lexicon, Henry George Liddell and Robert Scott, revised and augmented by Henry Stuart Jones, Oxford: Clarendon Press) のデータにGemini API (モデルID : gemini-3.6-flash) による和訳を付し、CC BY-SA 4.0に従って公開する。
+0. 本プロジェクトの目的  
+本プロジェクトの目的は、古典ギリシア語の辞書に誰でもアクセスし、内容について議論できる場を提供することである。  
+そのために、PERSEUSが公開しているLSJ (A Greek-English Lexicon, Henry George Liddell and Robert Scott, revised and augmented by Henry Stuart Jones, Oxford: Clarendon Press) のデータにGemini API (モデルID : gemini-3.6-flash) による和訳を付し、CC BY-SA 4.0に従って公開する。  
 初版のための作業期間は2026年9-12月であった。
 
-本プロジェクトは、特定の個人や団体が辞書を所有し、継続的に管理することを目的とするものではない。
-私自身、epwing for the classicsのデータや、PERSEUSやLogeionのオンラインツールなどを、ありがたく使わせてもらってきた。
+本プロジェクトは、特定の個人や団体が辞書を所有し、継続的に管理することを目的とするものではない。  
+私自身、epwing for the classicsのデータや、PERSEUSやLogeionのオンラインツールなどを、ありがたく使わせてもらってきた。  
 ただ、それらは日本語の訳語がなかったので、苦労も多かった。
 
-本プロジェクトよりも優れたものが、同じく自由な利用条件のもとで公開されるならば、私はその成果を一利用者として歓迎し、利用させていただきたい。
+本プロジェクトよりも優れたものが、同じく自由な利用条件のもとで公開されるならば、私はその成果を一利用者として歓迎し、利用させていただきたい。  
 本プロジェクトの成果が、よりよいものを生み出すための一つの足掛かりとなるならば、それで十分である。
 
 
-0.1 プロジェクトの背景
-古典ギリシア語の辞書というとき、定番となるものの筆頭の一つはLSJである。
-しかしLSJによる英語表現は非常に古く、義務教育である程度の英語知識があるとはいえ、その内容を理解するには高度に専門的な教育が必要である、と感じている。
-用語や出典については、使っているうちに慣れていく部分が多いとしても、である。
+0.1 プロジェクトの背景  
+古典ギリシア語の辞書というとき、定番となるものの筆頭の一つはLSJである。  
+しかしLSJによる英語表現は非常に古く、義務教育である程度の英語知識があるとはいえ、その内容を理解するには高度に専門的な教育が必要である、と感じている。  
+用語や出典については、使っているうちに慣れていく部分が多いとしても、である。  
 私たちの母語である日本語で書かれた大辞典が必要、というのは、おそらく多くの人が感じていることではないか、と思う。
 
-0.2 PERSEUSによるデータ利用の意図
-幸いにして、PERSEUSからLSJ(実際にはLiddell & Scottの版かもしれないが)のデータがCC BY-SA 4.0で公開されている。
+0.2 PERSEUSによるデータ利用の意図  
+幸いにして、PERSEUSからLSJ(実際にはLiddell & Scottの版かもしれないが)のデータがCC BY-SA 4.0で公開されている。  
 これにAIのおざなりな訳であっても、日本語訳がついたデータがあれば使い出があるのでは、と思いついたのが本プロジェクトの出発点になる。
 
-なぜこれを選んだかというと、CC BY-SA 4.0によって、派生物もFreeで提供されるであろう、ことを私が望んでいるからである。
+なぜこれを選んだかというと、CC BY-SA 4.0によって、派生物もFreeで提供されるであろう、ことを私が望んでいるからである。  
 高度に専門教育を受けた知識と、専門書を買える程度は財力がある人ではなくて、もっと、古典ギリシア語の入り口に立っている人でも、気軽にアクセスできるものが必要だ、という個人的な見解に基づいている。
 
-0.3 2026年現在における国内辞書の現状と課題
-日本語で書かれた古典ギリシア語の辞書はある。
+0.3 2026年現在における国内辞書の現状と課題  
+日本語で書かれた古典ギリシア語の辞書はある。  
 しかし、それらはLSJに比べればはるかに小規模で、高価にすぎる(それら辞典の価値を認めていないわけでは決してない)。
 
 
-1. 本プロジェクトの元データ
-元データは、たまたま取得していた2025/08/04時点でのPERSEUS公開のLSJデータをもとに、一部2026/09/07に差し替えがあったと判断してダウンロードしなおしたものを使っている。
+1. 本プロジェクトの元データ  
+元データは、たまたま取得していた2025/08/04時点でのPERSEUS公開のLSJデータをもとに、一部2026/09/07に差し替えがあったと判断してダウンロードしなおしたものを使っている。  
 
 
-2. 本プロジェクトの入力データと結果物
-入力データ : grc.lsj.perseus-engN.xml (N=1-27)
-出力データ : grc.lsj.perseus-engN_translated_fixed.xml (N=1-27)
+2. 本プロジェクトの入力データと結果物  
+入力データ : grc.lsj.perseus-engN.xml (N=1-27)  
+出力データ : grc.lsj.perseus-engN_translated_fixed.xml (N=1-27)  
 
 
-3. 本プロジェクトの中間生成物
-grc.lsj.perseus-engN_ph.xml (N=1-27) : 元XMLの英文部分にプレースホルダとして通し番号を付与したもの
-grc.lsj.perseus-engN_textmap.json (N=1-27) : プレースホルダとして付与した番号と、その内容英文のリスト
-grc.lsj.perseus-engN_translated.json (N=1-27) : 上記リストの英文にGemini-APIを通して和訳したもののリスト
+3. 本プロジェクトの中間生成物  
+grc.lsj.perseus-engN_ph.xml (N=1-27) : 元XMLの英文部分にプレースホルダとして通し番号を付与したもの  
+grc.lsj.perseus-engN_textmap.json (N=1-27) : プレースホルダとして付与した番号と、その内容英文のリスト  
+grc.lsj.perseus-engN_translated.json (N=1-27) : 上記リストの英文にGemini-APIを通して和訳したもののリスト  
 
 
-4. 本プロジェクトの問題点
-問題点として2026年12月現在、認識しているものは以下のものである。
+4. 本プロジェクトの問題点  
+問題点として2026年12月現在、認識しているものは以下のものである。  
 
-4.1 不適切な訳語
+4.1 不適切な訳語  
 何も考えずにAIを通しただけなので、多くの訳語が不適切であると思われる。
 
-4.2 英語-ギリシア語混合文
-本プロジェクトでは英文(または英単語)にプレースホルダとしての番号を割り当て、都度和訳している。
+4.2 英語-ギリシア語混合文  
+本プロジェクトでは英文(または英単語)にプレースホルダとしての番号を割り当て、都度和訳している。  
 このため、英語-ギリシア語混合文においては、ギリシア語前後の英文が連続した一つの文ではなく、それぞれが単独の文章(または単語)として処理されている。
 
-4.2.1 文脈の分断
+4.2.1 文脈の分断  
 英文を個別に抽出して翻訳しているため、同じ項目内の前後関係や、代名詞・省略表現などの文脈が翻訳時に失われている可能性がある。
 
-4.2.2 英文表記に日本語訳が付与されていない箇所がある
-現時点で把握している箇所は、以下の通り
-grc.lsj.perseus-eng16_translated_fixed.xml	n74523	o)pi/sw	the		
-grc.lsj.perseus-eng16_translated_fixed.xml	n76028	ou)=s	(ii B. C.)		
-grc.lsj.perseus-eng17_translated_fixed.xml	n85551	polu/xoos	the		
-grc.lsj.perseus-eng17_translated_fixed.xml	n88437	prorrhtiko/s	on prognosis,		
-grc.lsj.perseus-eng1_translated_fixed.xml	n15047	a)riqmo/s	the		
-grc.lsj.perseus-eng21_translated_fixed.xml	n93166	salpi/zw	the trumpet sounded		
-grc.lsj.perseus-eng25_translated_fixed.xml	n113849	xerso/nhsos	the		
-grc.lsj.perseus-eng26_translated_fixed.xml	n115887	yuxh/	the		
-grc.lsj.perseus-eng4_translated_fixed.xml	n24841	diai/resis	distinction,		
+4.2.2 英文表記に日本語訳が付与されていない箇所がある  
+現時点で把握している箇所は、以下の通り  
+grc.lsj.perseus-eng16_translated_fixed.xml	n74523	o)pi/sw	the  		  
+grc.lsj.perseus-eng16_translated_fixed.xml	n76028	ou)=s	(ii B. C.)  		  
+grc.lsj.perseus-eng17_translated_fixed.xml	n85551	polu/xoos	the		  
+grc.lsj.perseus-eng17_translated_fixed.xml	n88437	prorrhtiko/s	on prognosis,		  
+grc.lsj.perseus-eng1_translated_fixed.xml	n15047	a)riqmo/s	the		  
+grc.lsj.perseus-eng21_translated_fixed.xml	n93166	salpi/zw	the trumpet sounded		  
+grc.lsj.perseus-eng25_translated_fixed.xml	n113849	xerso/nhsos	the		  
+grc.lsj.perseus-eng26_translated_fixed.xml	n115887	yuxh/	the		  
+grc.lsj.perseus-eng4_translated_fixed.xml	n24841	diai/resis	distinction,		  
 
 
-4.3 専門用語・略号・文献参照
+4.3 専門用語・略号・文献参照  
 LSJ固有の略号、文法用語、文献参照などについて、適切に処理できているか検証していない。
 
-5. 本プロジェクトの位置づけ
-本プロジェクトで公開するデータは、AIによる翻訳を付加した実験的な中間物であり、校閲・検証を経た完成版の辞書ではない。
-本データは、利用者による検討、修正、再構成、他の形式への変換などを妨げるものではない。
+5. 本プロジェクトの位置づけ  
+本プロジェクトで公開するデータは、AIによる翻訳を付加した実験的な中間物であり、校閲・検証を経た完成版の辞書ではない。  
+本データは、利用者による検討、修正、再構成、他の形式への変換などを妨げるものではない。  
 また、本プロジェクトから派生した、より優れたプロジェクトが独立して発展することを歓迎する。
 本プロジェクト自体の継続や維持を最終目的とするものではなく、古典ギリシア語の語彙資料が自由に利用できる形で広く提供されることを目指す。
